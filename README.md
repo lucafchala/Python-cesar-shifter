@@ -1,10 +1,19 @@
-INFO
+# Python-cesar-shifter
 
-This is a amateur programn
+Caesar cipher in Python, made in 2021 as a beginner project at [Mundo Maker](https://www.mundomaker.cc/). Kept as it was.
 
-If you use this project for youtube and this thing put my github and the repository github (https://github.com/tucas17gamer/Python-cesar-shifter) on the description 
+| File | What it does |
+|---|---|
+| `cesar shifter.py` | Encodes or decodes a text with a number as the key |
+| `hack` | Brute force: prints the text with each of the 52 keys and saves them to `result_file.txt` |
 
-requirements:
-Python==3.9
+The alphabet is `a–z` followed by `A–Z`, so the key wraps at 52, not 26. Spaces, digits and accented letters stay as they are.
 
-In the future I will create a program like that with a password with text for each caracter in the text to codificate
+```bash
+python3 "cesar shifter.py"
+python3 hack
+```
+
+Written for Python 3.9; it uses nothing outside the standard library. This cipher is a toy: don't protect anything with it.
+
+If you use this in a video, please link the repository: <https://github.com/lucafchala/Python-cesar-shifter>.
